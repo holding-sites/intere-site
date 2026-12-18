@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://intere.hk/sitemap.xml
